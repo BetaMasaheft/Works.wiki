@@ -8,4 +8,4 @@ Independent entries are to be created for:
 
 - the Mazmura Dāwit and the Canticles of the Prophets 
 
-- single hymns in collections of wāzemā hymns (LIT2504wazema to be used for the collection)
+- single hymns in collections of Dǝggʷā and Wāzemā hymns (LIT3178Deggwa and LIT2504wazema to be used for the collection, respectively).
