@@ -10,4 +10,6 @@ Independent entries are to be created for:
 
 - single hymns in collections of Dǝggʷā, Wāzemā and Mawāśǝʾǝt hymns (LIT3178Deggwa, LIT2504wazema, and LIT1990Mawase to be used for the collections, respectively).
 
+Sections of the following works should be textparts and not receive independent IDs:
+
 - Wəddāse Māryām, Wəddāse ʾAmlāk, ʾArgānona Māryām should not receive ids for days of the week
