@@ -18,6 +18,6 @@ Sections of the following works should be textparts and not receive independent 
 For the Gospels:
 
 - LIT1560Gospel for the four Gospels
-- LIT2709Matthew etc. for the text of each single Gospel without tituli and introduction (HAVE TO BE RESTORED)
-- LIT1558Matthew etc. for the text of each single Gospel including tituli and introduction as textparts
+- LIT2709Matthew (Bəsrāta Mātewos), LIT2711Mark (Bəsrāta Mārqos), LIT2713Luke (Bəsrāta Luqās), and LIT2715John (Bəsrāta Yoḥannəs) for the text of each single Gospel without tituli and introduction;
+- LIT1558Matthew, LIT1882MarkGo, LIT1812GospelLuke, and LIT1693John for the text of each single Gospel including tituli and introduction as textparts
 - no individual records for tituli and introductions
