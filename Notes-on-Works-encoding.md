@@ -15,6 +15,10 @@ Sections of the following works should be textparts and not receive independent 
 
 - Wəddāse Māryām, Wəddāse ʾAmlāk, ʾArgānona Māryām should not receive ids for days of the week
 
+Excerpts from works which have a stable structure and transmission remain textparts:
+
+- Single homilies of LIT3989Aragawi ʾAragāwi manfasāwi
+
 For the Gospels:
 
 - LIT1560Gospel for the four Gospels
